@@ -71,6 +71,11 @@ AquaGuard-Arduino/
 │   └── test_results.md
 └── README.md
 ```
+## Circuit Diagram
+
+The following image shows the Arduino Uno circuit used for the AquaGuard simulation.
+
+![AquaGuard Arduino Circuit](Simulation/circuit.png)
 
 ### Project Status
 
