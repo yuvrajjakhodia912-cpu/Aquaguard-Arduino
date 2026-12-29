@@ -77,6 +77,12 @@ The following image shows the Arduino Uno circuit used for the AquaGuard simulat
 
 ![AquaGuard Arduino Circuit](Simulation/Circuit.png)
 
+## Project Demonstration
+
+A video demonstration of the AquaGuard Arduino simulation is available below.
+
+[Watch AquaGuard Demo](Simulation/AquaGuard_Demo.mp4)
+
 ### Project Status
 
 Arduino simulation completed successfully.
