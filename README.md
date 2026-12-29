@@ -58,6 +58,7 @@ The project was simulated using Tinkercad Circuits.
 
 The main operating conditions were tested, including automatic irrigation, flow detection, flow timeout, sensor fault, current fault, manual stop and fault reset.
 
+
 ### Project Structure
 
 ```text
@@ -65,12 +66,16 @@ AquaGuard-Arduino/
 ├── Arduino_Code/
 │   └── AquaGuard_Controller.ino
 ├── Simulation/
-│   ├── Circuit
-│   └── Testresult
+│   ├── Circuit.png
+│   ├── Testresult.png
+│   └── AquaGuard_Demo.mp4
 ├── Documentation/
-│   └── test_results.md
+│   ├── test_results.md
+│   ├── system_block_diagram.md
+│   └── limitations_and_future_work.md
 └── README.md
 ```
+
 ## Circuit Diagram
 
 The following image shows the Arduino Uno circuit used for the AquaGuard simulation.
