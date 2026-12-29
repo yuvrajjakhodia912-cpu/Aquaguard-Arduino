@@ -9,16 +9,18 @@ Tinkercad Circuits – Arduino Uno R3
 
 ## Test Results
 
-| No. |        Test        |          Expected Result           | Status |
-|-----|--------------------|------------------------------------|--------|
-|  1  | Dry soil detection |               Pump ON              |  PASS  |
-|  2  | Wet soil detection |              Pump OFF              |  PASS  |
-|  3  |   Flow detection   |       Pump continues running       |  PASS  |
-|  4  |    Flow timeout    |         Pump OFF, fault ON         |  PASS  |
-|  5  |   Sensor failure   |         Pump OFF, fault ON         |  PASS  |
-|  6  |    Current fault   |         Pump OFF, fault ON         |  PASS  |
-|  7  |    Manual stop     |              Pump OFF              |  PASS  |
-|  8  |    Fault reset     | Fault clears under safe conditions |  PASS  |
+| No. |            Test            |                      Expected Result                       |  Status  |
+|-----|----------------------------|------------------------------------------------------------|---------|
+|  1  |     Dry soil detection     |                           Pump ON                          |   PASS  |
+|  2  |     Wet soil detection     |                          Pump OFF                          |   PASS  |
+|  3  |       Flow detection       |                   Pump continues running                   |   PASS  |
+|  4  |        Flow timeout        |                     Pump OFF, fault ON                     |   PASS  |
+|  5  |       Sensor failure       |                     Pump OFF, fault ON                     |   PASS  |
+|  6  |        Current fault       |                     Pump OFF, fault ON                     |   PASS  |
+|  7  |        Manual stop         |                          Pump OFF                          |   PASS  |
+|  8  |        Fault reset         |             Fault clears under safe conditions             |   PASS  |
+|  9  | Flow stops after detection |        Fault activates after 5 seconds without flow        |   PASS  |
+|  10 | Fault reset after timeout  | Fault clears and irrigation restarts under safe conditions |   PASS  |
 
 ## Observations
 
