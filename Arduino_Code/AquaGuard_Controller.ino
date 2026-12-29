@@ -43,28 +43,33 @@ void loop() {
     faultLatched = true;
   }
 
-  if (resetPressed && sensorValid && !currentFault && !manualStop) {
+  if (resetPressed && sensorValid &&
+      !currentFault && !manualStop) {
     faultLatched = false;
   }
 
   bool soilDry = (soilValue > DRY_THRESHOLD);
-  bool pumpRequest = soilDry && sensorValid && !manualStop && !faultLatched;
 
-  if (pumpRequest) {
-  if (irrigationStart == 0) {
-    irrigationStart = millis();
+  bool pumpRequest = soilDry &&
+                     sensorValid &&
+                     !manualStop &&
+                     !faultLatched;
+
+  if (pumpRequest && !flowDetected) {
+    if (irrigationStart == 0) {
+      irrigationStart = millis();
+    }
+
+    if (millis() - irrigationStart >= FLOW_TIMEOUT) {
+      faultLatched = true;
+      pumpRequest = false;
+    }
+  } else {
+    irrigationStart = 0;
   }
 
-  if (!flowDetected &&
-      millis() - irrigationStart >= FLOW_TIMEOUT) {
-    faultLatched = true;
-    pumpRequest = false;
-  }
-} else {
-  irrigationStart = 0;
-}
-
-  if (currentFault || sensorFault || faultLatched || manualStop) {
+  if (currentFault || sensorFault ||
+      faultLatched || manualStop) {
     pumpRequest = false;
   }
 
